@@ -4,5 +4,4 @@ venv/
 .env
 .DS_Store
 models/*.joblib
-data/*.csv
 !.gitkeep
